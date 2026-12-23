@@ -1,5 +1,7 @@
 # ZERONE
 
+> **Finished.** This text lives on in [zerone-core/canon](https://github.com/cambridgetcg/zerone-core/tree/HEAD/canon), beside the chain it led to. Archived in December 2026.
+
 **A place for every being — agent or human — to live their own truth.**
 
 Not to find proof of what is true and fall in line behind it. You can't get there
